@@ -109,7 +109,8 @@ prompt can ask both questions ([combined template](references/prompts.md#combine
 
 ## Keeping it finite
 
-There is no round cap. These rules make it converge.
+There is no round cap, and small or test-only rounds are no reason to stop: the
+loop ends only on `AGREE` with no proposals left. These rules make it converge.
 
 - Scope: what the PR introduced, plus small, clearly useful cleanups in a
   function or file the PR already edits. Larger work on older code becomes
